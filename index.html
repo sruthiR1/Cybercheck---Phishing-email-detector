@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberCheck</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🛡️ CyberCheck</h1>
+        <p class="tagline">Quick cybersecurity checks for everyday users</p>
+
+        <!-- PASSWORD CHECKER -->
+        <section class="card">
+            <h2>🔐 Password Strength Checker</h2>
+            <input id="passwordInput" type="password" placeholder="Enter a password...">
+            <button onclick="checkPassword()">Check</button>
+            <p id="passwordResult"></p>
+        </section>
+
+        <!-- LINK SAFETY CHECKER -->
+        <section class="card">
+            <h2>🔗 Link Safety Checker</h2>
+            <input id="urlInput" type="text" placeholder="Paste a link...">
+            <button onclick="checkURL()">Scan</button>
+            <p id="urlResult"></p>
+        </section>
+
+        <!-- CYBER TIPS -->
+        <section class="card">
+            <h2>💡 Cyber Tips</h2>
+            <button onclick="showTip()">Give me a tip</button>
+            <p id="tipOutput"></p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
